@@ -13,7 +13,7 @@
 
 ```shell
    cd src/userplugins
-   git clone https://github.com/Extinwata/multiSelect.git
+   git clone https://github.com/kestrelv3tla/multiSelect.git
    cd ../..
    pnpm build
    ```
